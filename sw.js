@@ -1,5 +1,5 @@
 /* Service worker: salva il gioco sul telefono per usarlo senza internet */
-var CACHE='roma-aeterna-v3';
+var CACHE='roma-aeterna-v4';
 var FILES=['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/maskable-512.png','./icons/apple-touch-icon.png'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(FILES);}).then(function(){return self.skipWaiting();}));
